@@ -8,23 +8,23 @@ msgstr ""
 "Project-Id-Version: linuxmint\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
 "POT-Creation-Date: 2026-11-12 11:26+0000\n"
-"PO-Revision-Date: 2024-06-15 11:32+0000\n"
+"PO-Revision-Date: 2026-12-03 09:15+0000\n"
 "Last-Translator: Quentin PAGÈS <Unknown>\n"
 "Language-Team: Occitan (post 1500) <oc@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2026-11-24 12:00+0000\n"
-"X-Generator: Launchpad (build 012091084314157d19ae714f55ef4c582ff0feb5)\n"
+"X-Launchpad-Export-Date: 2026-12-14 12:48+0000\n"
+"X-Generator: Launchpad (build f0ec40ff678377d166ab3b4f3cbe1631738a6d91)\n"
 
 #: plugin/xapp-status-plugin.c:479 plugin/xapp-status-plugin.desktop.in:3
 #: plugin/configure.glade:101
 msgid "XApp Status Plugin"
-msgstr "Plugin XApp Estats"
+msgstr "Empeuton d'estat XApp"
 
 #: plugin/xapp-status-plugin.c:484 plugin/xapp-status-plugin.desktop.in:4
 msgid "Area where XApp Status icons appear"
-msgstr "Aira ont iconas de XApp Estats pareisson"
+msgstr "Zòna ont las icònas d'estat XApp apareisson"
 
 #: plugin/configure.glade:16
 msgid "Use optimal size for panel"
@@ -64,7 +64,7 @@ msgstr "20 px"
 
 #: plugin/configure.glade:135
 msgid "Icon sizes"
-msgstr "Talha d’icònas"
+msgstr "Talhas d’icònas"
 
 #: plugin/configure.glade:157
 msgid "Color"
